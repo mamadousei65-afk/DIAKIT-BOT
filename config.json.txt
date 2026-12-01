@@ -1,0 +1,20 @@
+{
+  "users": {
+    "22396873363": {
+      "sudoList": [
+        "22396873363@s.whatsapp.net",
+        "22396873363@s.whatsapp.net"
+      ],
+      "tagAudioPath": "database/DigiX.mp3",
+      "antilink": true,
+      "response": true,
+      "autoreact": false,
+      "prefix": ".",
+      "reaction": "⚡",
+      "welcome": true,
+      "record": true,
+      "type": true,
+      "publicMode": false
+    }
+  }
+}
